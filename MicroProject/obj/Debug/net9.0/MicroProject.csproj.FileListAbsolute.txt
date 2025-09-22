@@ -189,3 +189,4 @@ D:\TeamCollabWall\MicroProject\obj\Debug\net9.0\MicroProject.pdb
 D:\TeamCollabWall\MicroProject\obj\Debug\net9.0\MicroProject.genruntimeconfig.cache
 D:\TeamCollabWall\MicroProject\obj\Debug\net9.0\ref\MicroProject.dll
 D:\TeamCollabWall\MicroProject\obj\Debug\net9.0\compressed\r7r1arwsnh-mntxfabmcs.gz
+D:\TeamCollabWall\MicroProject\obj\Debug\net9.0\MicroProject.sourcelink.json
